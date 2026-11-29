@@ -8,6 +8,18 @@
 // Поля tag_uz / tag_ru — это категория новости (отображается цветной плашкой)
 const newsData = [
     {
+        image: "images/pdp_botulizm1.jpg",
+        tag_uz: "Targ‘ibot",
+        tag_ru: "Профилактика",
+        date: "29.11.2026",
+        title_uz: "“Botulizmdan ehtiyot bo‘ling” mavzusida targ‘ibot tadbiri o‘tkazildi",
+        title_ru: "Проведено профилактическое мероприятие на тему «Остерегайтесь ботулизма»",
+        excerpt_uz: "“PDP UNIVERSITY” nodavlat oliygohi talabalari bilan Sanepidqo‘mita Sergeli tuman bo‘limi mutaxassislari hamda Favqulodda vaziyatlar bo‘limi xodimlari hamkorlikda targ‘ibot tadbirini o‘tkazdilar.",
+        excerpt_ru: "Специалисты Сергелийского районного отдела Санэпидкомитета совместно с сотрудниками отдела по чрезвычайным ситуациям провели профилактическую встречу со студентами негосударственного вуза «PDP UNIVERSITY».",
+        body_uz: "“Botulizmdan ehtiyot bo‘ling” mavzusida targ‘ibot tadbiri o‘tkazildi\n\n♦️ “PDP UNIVERSITY” nodavlat oliygohi talabalari bilan Sanepidqo‘mita Sergeli tuman bo‘limi mutaxassislari hamda Favqulodda vaziyatlar bo‘limi xodimlari hamkorlikda “Botulizmdan ehtiyot bo‘ling” mavzusida targ‘ibot tadbirini o‘tkazdilar.\n\n♦️ Tadbirda ovqatdan zaharlanish, xususan botulizm kasalligini keltirib chiqaruvchi omillar, ularni oldini olish chora-tadbirlari hamda sog‘lom ovqatlanish tamoyillari haqida videorolik va infografikalar orqali batafsil ma’lumot berildi. Botulizm xavfini keltirib chiqaruvchi konserva mahsulotlarining ko‘rinishi va belgilari talabalarga namoyish etildi.\n\n♦️ Tadbir davomida talabalarga gripp va O‘RI kasalliklarining profilaktik va epidemiyasiga qarshi chora-tadbirlari to‘g‘risida ham tushuntirish ishlari o‘tkazilib, targ‘ibot materiallari tarqatildi.\n\nSanepidqo‘mita Toshkent shahar boshqarmasi Sergeli tuman bo‘limi",
+        body_ru: "Проведено профилактическое мероприятие на тему «Остерегайтесь ботулизма»\n\n♦️ Специалисты Сергелийского районного отдела Санэпидкомитета совместно с сотрудниками отдела по чрезвычайным ситуациям провели профилактическое мероприятие на тему «Остерегайтесь ботулизма» для студентов негосударственного высшего учебного заведения «PDP UNIVERSITY».\n\n♦️ В ходе встречи с помощью видеороликов и инфографики была представлена подробная информация о факторах, вызывающих пищевые отравления, в частности ботулизм, мерах их профилактики и принципах здорового питания. Студентам наглядно продемонстрировали внешний вид и признаки недоброкачественных консервированных продуктов, представляющих риск заражения ботулизмом.\n\n♦️ Кроме того, студентам разъяснили меры профилактики и противоэпидемической защиты от гриппа и ОРВИ, а также раздали информационно-просветительские материалы.\n\nСергелийский районный отдел Ташкентского городского управления Санэпидкомитета"
+    },
+    {
         image: "images/news1.jpg",
         tag_uz: "Foydali maslahat",
         tag_ru: "Полезный совет",
@@ -60,6 +72,27 @@ const newsData = [
 // 2. ФОТОГАЛЕРЕЯ
 // Поля cat_uz / cat_ru — категория фото (по ним автоматически строятся кнопки-фильтры!)
 const photoGallery = [
+    {
+        src: "images/pdp_botulizm1.jpg",
+        cat_uz: "Profilaktika",
+        cat_ru: "Профилактика",
+        caption_uz: "“PDP UNIVERSITY” talabalari uchun botulizm profilaktikasi bo‘yicha targ‘ibot tadbiri",
+        caption_ru: "Профилактическое мероприятие по предупреждению ботулизма для студентов «PDP UNIVERSITY»"
+    },
+    {
+        src: "images/pdp_botulizm2.jpg",
+        cat_uz: "Profilaktika",
+        cat_ru: "Профилактика",
+        caption_uz: "Konserva mahsulotlarida botulizm xavfi belgilarini namoyish etish jarayoni",
+        caption_ru: "Демонстрация признаков опасности ботулизма в консервированной продукции"
+    },
+    {
+        src: "images/pdp_botulizm3.jpg",
+        cat_uz: "Profilaktika",
+        cat_ru: "Профилактика",
+        caption_uz: "Tadbir ishtirokchilari va talabalar bilan tushuntirish ishlari",
+        caption_ru: "Разъяснительная работа со студентами и участниками мероприятия"
+    },
     {
         src: "images/laboratory.jpg",
         cat_uz: "Laboratoriya",
